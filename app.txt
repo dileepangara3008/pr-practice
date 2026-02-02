@@ -1,1 +1,2 @@
 Base project
+This project demonstrates PR workflow
